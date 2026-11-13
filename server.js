@@ -12,6 +12,11 @@ const server = http.createServer(async (req, res) => {
         if (req.method === 'GET') {
             return await handleGet(res)
         }
+       else if (req.method === "POST") {
+
+        handlePost(req,res)
+            
+        }
 /*
 Challenge: 
    1. Add a route for a POST request to '/api'.

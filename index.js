@@ -4,7 +4,7 @@ try {
   renderCards(response)
 } catch (err) {
   console.log(err)
-}
+}  
 
 function renderCards(cardsData) {
   const container = document.querySelector(".cards-container")

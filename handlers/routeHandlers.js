@@ -7,10 +7,8 @@ export async function handleGet(res) {
   sendResponse(res, 200, 'application/json', content)
 }  
 
-// handlePost
+export function handlePost(req,res){
+   console.log("post  recieved")
+}
 
-/*
-Challenge:
-  1. Create and export a function called handlePost().
-  2. For now, that function can just log 'POST request received'.
-*/
+ 
